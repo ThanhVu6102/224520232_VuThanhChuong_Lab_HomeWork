@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://lab5-hw3-chat-api.onrender.com/api/$1"
+    }
+  ]
+}
